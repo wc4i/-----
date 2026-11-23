@@ -3,6 +3,7 @@
 // 💡 提示：链接必须包含 http:// 或 https:// 开头。
 
 const ostDatabase = [
+    { title: "2026.11 - Grand Theft Auto VI：The Album.zip", link: "https://pan.baidu.com/s/19142XFRuW9xIIuQM4QrlLQ?pwd=8023" }
     { title: "2023 一路朝阳 影视原声带", link: "https://pan.baidu.com/s/14djjaVNr2GXzvR99qvMpsw?pwd=8023" },
     { title: "2026.10 - 美人余 影视原声带 [24-48]", link: "https://pan.baidu.com/s/1LKAQX28vnfrD3bVNqLCMUg?pwd=8023" },
     { title: "2017 醉玲珑 电视剧原声带", link: "https://pan.baidu.com/s/1xmFOfm_TNAGJj0Kp4U-Q6Q?pwd=8023" },
