@@ -262,5 +262,7 @@ const variousDatabase = [
     { title: "2017 生活长短诗 [网易石头计划3].zip", link: "https://pan.baidu.com/s/12t-KNsCc8KjioVxCvjA59g?pwd=8023" },
     { title: "2017 奇异馆 [网易石头计划9].zip", link: "https://pan.baidu.com/s/1HXVhbHQaJFEKt7z3wgjCfg?pwd=8023" },
     { title: "2017 活在你路过的小都市 [网易石头计划5].zip", link: "https://pan.baidu.com/s/1L6pQSShLaEzBPV2is9W_vg?pwd=8023" },
-    { title: "天爱 1-6集【英皇唱片】", link: "https://pan.baidu.com/s/1VPYON6ZwceGFa_fPB2kRQQ?pwd=8023" }
+    { title: "天爱 1-6集【英皇唱片】", link: "https://pan.baidu.com/s/1VPYON6ZwceGFa_fPB2kRQQ?pwd=8023" },
+    { title: "2022.07 - 出 新", link: "https://pan.baidu.com/s/1WtFB7TebfDiX7krl8c1DlA?pwd=8023", link2: "https://www.guangyapan.com/s/1974882314528931924_amyut_Ktd3Ne680O" },
+    { title: "2022.01 - 孤独面店 [24-48]", link: "https://pan.baidu.com/s/1BsO1lkkJGTufAOHtRdGEJg?pwd=8023", link2: "https://www.guangyapan.com/s/1974882323248906259_amyut_Ktd3Ne680O" }
 ];
