@@ -187,7 +187,6 @@ const variousDatabase = [
     { title: "1997 美丽新乐园2", link: "https://pan.baidu.com/s/13F1EnhXRZq07p638MXO8UA?pwd=8023" },
     { title: "2007 13 2007快乐男声", link: "https://pan.baidu.com/s/1COsB6P2DAptcYRp1LosaEw?pwd=8023" },
     { title: "2013 大家利事【Big Four】", link: "https://pan.baidu.com/s/1roH0uRwWAnhj13N1cbt7BA?pwd=8023" },
-    { title: "2024 -1 [24-48]", link: "https://pan.baidu.com/s/1m11GUQRoQhhH1rnc-DbfkA?pwd=8023" },
     { title: "2021 青春的花路", link: "https://pan.baidu.com/s/1mE8K5m1wejIO03BagdmNKw?pwd=8023" },
     { title: "2020 故宫·印记", link: "https://pan.baidu.com/s/1Oc6e25kjL8O3_DRU09Tyfg?pwd=8023" },
     { title: "2023 不如在歌里遇见", link: "https://pan.baidu.com/s/145A5waAZ1iO7Aqg6w6vhJg?pwd=8023" },
@@ -264,5 +263,6 @@ const variousDatabase = [
     { title: "2017 活在你路过的小都市 [网易石头计划5].zip", link: "https://pan.baidu.com/s/1L6pQSShLaEzBPV2is9W_vg?pwd=8023" },
     { title: "天爱 1-6集【英皇唱片】", link: "https://pan.baidu.com/s/1VPYON6ZwceGFa_fPB2kRQQ?pwd=8023" },
     { title: "2022.07 - 出 新", link: "https://pan.baidu.com/s/1WtFB7TebfDiX7krl8c1DlA?pwd=8023", link2: "https://www.guangyapan.com/s/1974882314528931924_amyut_Ktd3Ne680O" },
-    { title: "2022.01 - 孤独面店 [24-48]", link: "https://pan.baidu.com/s/1BsO1lkkJGTufAOHtRdGEJg?pwd=8023", link2: "https://www.guangyapan.com/s/1974882323248906259_amyut_Ktd3Ne680O" }
+    { title: "2022.01 - 孤独面店 [24-48]", link: "https://pan.baidu.com/s/1BsO1lkkJGTufAOHtRdGEJg?pwd=8023", link2: "https://www.guangyapan.com/s/1974882323248906259_amyut_Ktd3Ne680O" },
+    { title: "2026.11 - 联名2 [24-48]", link: "https://pan.baidu.com/netdisk/share?surl=GacrgsK7cFgA_2ov-xdoKw", link2: "https://www.guangyapan.com/s/1975408408927731755_amyut_Ktd3Ne680O" }
 ];
